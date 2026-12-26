@@ -10,7 +10,7 @@
     "lint": "pnpm run \"/^lint:.*/\"",
     "lint:slop-police": "slop-police"
   },
-  "packageManager": "pnpm@9.15.0",
+  "packageManager": "pnpm@10.34.10",
   "devDependencies": {
     "concurrently": "^8.2.2",
     "git-filter": "2.6.0",
